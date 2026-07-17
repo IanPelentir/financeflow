@@ -1,0 +1,132 @@
+/* Notebook / Telas Médias */
+@media (max-width: 1200px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .reports-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tablets e Celulares deitados */
+@media (max-width: 1024px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+    
+    .sidebar {
+        position: fixed;
+        left: -100%;
+        top: 0;
+        bottom: 0;
+        width: var(--sidebar-width);
+        z-index: var(--z-sidebar);
+        transition: left var(--transition-normal);
+        grid-column: auto;
+    }
+    
+    .sidebar.active {
+        left: 0;
+    }
+    
+    .app {
+        grid-column: 1;
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .charts {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Celulares e Tablets em pé */
+@media (max-width: 768px) {
+    .dashboard {
+        padding: var(--space-md);
+        gap: var(--space-md);
+    }
+    
+    .cards {
+        gap: var(--space-md);
+    }
+    
+    .charts {
+        gap: var(--space-md);
+    }
+    
+    .panel {
+        padding: var(--space-lg);
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+    
+    .search-wrapper {
+        display: none; /* Esconde campo de busca padrão no header para priorizar espaço */
+    }
+    
+    .user-info {
+        display: none; /* Esconde saudação escrita */
+    }
+    
+    .transaction-row {
+        grid-template-columns: auto 1fr auto;
+        gap: var(--space-xs);
+    }
+    
+    .transaction-date {
+        display: none; /* Oculta na tabela */
+    }
+    
+    .transaction-actions {
+        grid-column: 3;
+        grid-row: 1 / span 2;
+        justify-content: flex-end;
+    }
+    
+    .transaction-amount {
+        grid-column: 3;
+        grid-row: 1;
+        text-align: right;
+    }
+}
+
+/* Celulares Pequenos */
+@media (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .reports-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .header {
+        padding: 0 var(--space-md);
+    }
+    
+    .setting-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-xs);
+    }
+    
+    .setting-item input {
+        width: 100%;
+    }
+    
+    .toggle-group {
+        width: 100%;
+    }
+    
+    .toggle-option {
+        flex: 1;
+        text-align: center;
+    }
+}

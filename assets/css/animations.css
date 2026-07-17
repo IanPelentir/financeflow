@@ -1,0 +1,211 @@
+/* Efeitos de Hover */
+.card.panel:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(37, 99, 235, 0.2);
+}
+
+[data-theme="dark"] .card.panel:hover {
+    border-color: rgba(59, 130, 246, 0.3);
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.menu a:active {
+    transform: scale(0.98);
+}
+
+.icon-btn:active {
+    transform: scale(0.95);
+}
+
+/* Transição Geral do Body para Troca de Tema */
+body {
+    transition: background-color var(--transition-normal), color var(--transition-normal);
+}
+
+/* Scrollbar Customizada */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-border);
+    border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-text-light);
+}
+
+/* Fade-In de Carregamento com Stagger */
+.hero { animation: fadeInUp var(--transition-slow) forwards; }
+.cards { animation: fadeInUp var(--transition-slow) 0.1s forwards; opacity: 0; }
+.charts { animation: fadeInUp var(--transition-slow) 0.2s forwards; opacity: 0; }
+.transactions { animation: fadeInUp var(--transition-slow) 0.3s forwards; opacity: 0; }
+.tasks { animation: fadeInUp var(--transition-slow) 0.4s forwards; opacity: 0; }
+.reports { animation: fadeInUp var(--transition-slow) 0.5s forwards; opacity: 0; }
+.goals { animation: fadeInUp var(--transition-slow) 0.6s forwards; opacity: 0; }
+.settings { animation: fadeInUp var(--transition-slow) 0.7s forwards; opacity: 0; }
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Elementos de Background */
+.background-pattern {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: var(--z-background);
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* Camadas de Brilho (Glows) */
+.glow {
+    position: absolute;
+    border-radius: var(--radius-full);
+    filter: blur(100px);
+    -webkit-filter: blur(100px);
+    opacity: 0.12;
+    transition: var(--transition-slow);
+}
+
+[data-theme="dark"] .glow {
+    opacity: 0.08;
+}
+
+.glow-1 {
+    top: -10%;
+    left: -10%;
+    width: 50vw;
+    height: 50vw;
+    background-color: var(--color-primary);
+}
+
+.glow-2 {
+    bottom: -10%;
+    right: -10%;
+    width: 60vw;
+    height: 60vw;
+    background-color: var(--color-success);
+}
+
+.glow-3 {
+    top: 40%;
+    left: 60%;
+    width: 40vw;
+    height: 40vw;
+    background-color: var(--color-warning);
+}
+
+/* Partículas Flutuantes */
+.particle {
+    position: absolute;
+    background-color: var(--color-primary);
+    border-radius: var(--radius-full);
+    opacity: 0.2;
+    animation: floatParticle 15s infinite ease-in-out;
+}
+
+.particle-1 {
+    width: 8px;
+    height: 8px;
+    top: 15%;
+    left: 20%;
+    animation-delay: 0s;
+}
+
+.particle-2 {
+    width: 12px;
+    height: 12px;
+    top: 65%;
+    left: 15%;
+    background-color: var(--color-success);
+    animation-delay: 2s;
+}
+
+.particle-3 {
+    width: 6px;
+    height: 6px;
+    top: 30%;
+    left: 80%;
+    background-color: var(--color-warning);
+    animation-delay: 4s;
+}
+
+.particle-4 {
+    width: 10px;
+    height: 10px;
+    top: 75%;
+    left: 75%;
+    animation-delay: 6s;
+}
+
+.particle-5 {
+    width: 8px;
+    height: 8px;
+    top: 45%;
+    left: 45%;
+    background-color: var(--color-danger);
+    animation-delay: 8s;
+}
+
+@keyframes floatParticle {
+    0%, 100% {
+        transform: translateY(0) translateX(0) scale(1);
+    }
+    33% {
+        transform: translateY(-30px) translateX(20px) scale(1.1);
+    }
+    66% {
+        transform: translateY(15px) translateX(-15px) scale(0.9);
+    }
+}
+
+/* Animação para o card de meta e ícones */
+.card-icon {
+    transition: transform var(--transition-normal);
+}
+
+.card.panel:hover .card-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Overlay da Sidebar Mobile */
+.sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    z-index: calc(var(--z-sidebar) - 1);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--transition-normal);
+}
+
+.sidebar-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}

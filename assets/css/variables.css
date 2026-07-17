@@ -1,0 +1,107 @@
+:root {
+    /* Cores Light Mode */
+    --color-primary: #2563eb;
+    --color-primary-hover: #1d4ed8;
+    --color-primary-alpha: rgba(37, 99, 235, 0.1);
+    --color-success: #22c55e;
+    --color-success-alpha: rgba(34, 197, 94, 0.1);
+    --color-danger: #ef4444;
+    --color-danger-alpha: rgba(239, 68, 68, 0.1);
+    --color-warning: #eab308;
+    --color-warning-alpha: rgba(234, 179, 8, 0.1);
+    
+    --color-bg: #f8fafc;
+    --color-surface: #ffffff;
+    --color-sidebar: #0f172a;
+    --color-text: #0f172a;
+    --color-text-light: #64748b;
+    --color-border: #e2e8f0;
+
+    /* Glassmorphism Light */
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(226, 232, 240, 0.8);
+    --glass-blur: 12px;
+
+    /* Tipografia */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-xs: 0.75rem;
+    --font-sm: 0.875rem;
+    --font-md: 1rem;
+    --font-lg: 1.125rem;
+    --font-xl: 1.25rem;
+    --font-2xl: 1.5rem;
+    --font-3xl: 2rem;
+    
+    --line-height: 1.5;
+
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-semibold: 600;
+    --font-bold: 700;
+
+    /* Espaçamento */
+    --space-xxs: 0.25rem;
+    --space-xs: 0.5rem;
+    --space-sm: 0.75rem;
+    --space-md: 1rem;
+    --space-lg: 1.25rem;
+    --space-xl: 1.5rem;
+    --space-2xl: 2rem;
+    --space-3xl: 3rem;
+
+    /* Layout */
+    --header-height: 80px;
+    --sidebar-width: 260px;
+
+    /* Bordas e Sombras */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-full: 9999px;
+
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03);
+    --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.05), 0 4px 6px -2px rgba(0,0,0,0.02);
+
+    /* Transições */
+    --transition-fast: 0.15s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+
+    /* Camadas */
+    --z-background: -1;
+    --z-default: 1;
+    --z-sidebar: 10;
+    --z-header: 20;
+    --z-modal: 100;
+    --z-toast: 1000;
+}
+
+[data-theme="dark"] {
+    /* Cores Dark Mode */
+    --color-primary: #3b82f6;
+    --color-primary-hover: #2563eb;
+    --color-primary-alpha: rgba(59, 130, 246, 0.15);
+    --color-success: #10b981;
+    --color-success-alpha: rgba(16, 185, 129, 0.15);
+    --color-danger: #f43f5e;
+    --color-danger-alpha: rgba(244, 63, 94, 0.15);
+    --color-warning: #f59e0b;
+    --color-warning-alpha: rgba(245, 158, 11, 0.15);
+    
+    --color-bg: #0b0f19;
+    --color-surface: #111827;
+    --color-sidebar: #070a13;
+    --color-text: #f9fafb;
+    --color-text-light: #9ca3af;
+    --color-border: #1f2937;
+
+    /* Glassmorphism Dark */
+    --glass-bg: rgba(17, 24, 39, 0.7);
+    --glass-border: rgba(31, 41, 55, 0.8);
+    --glass-blur: 12px;
+
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.2);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.3), 0 2px 4px -1px rgba(0,0,0,0.2);
+    --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.4), 0 4px 6px -2px rgba(0,0,0,0.2);
+}
