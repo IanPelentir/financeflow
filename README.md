@@ -236,7 +236,7 @@ Desenvolvido com carinho por **Ian Pelentir Ramos**. Entre em contato ou acompan
       </a>
     </td>
     <td align="center">
-      <a href="https://linkedin.com/in/ianpelentir">
+      <a href="https://www.linkedin.com/in/ianpelentirdev/">
         <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
       </a>
     </td>
